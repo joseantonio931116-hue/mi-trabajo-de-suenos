@@ -1,0 +1,66 @@
+#encabezado {
+    background-color: darkblue;
+    color: white;
+    padding: 50px;
+    text-align: center;
+    font-size: 40px;
+}
+
+#encabezado h1{
+    font-size: 40px;
+    margin: 50px;
+}
+
+#encabezado p{
+    font-size:20px;
+    margin: 50px;
+}
+
+#descripcion{
+    background-color: aqua;
+    padding: 50px;
+    text-align: left;
+    font-size: 35px;
+    margin: 40px;
+}
+
+#descripcion img {
+    width: 1000px;
+    height: auto;
+}
+
+.resaltado {
+    background-color: antiquewhite;
+    color: black;
+    font-weight: bold;
+    padding: 10px;
+}
+
+
+.tabla-requisitos{
+    width: 100%;
+    border: 2px solid black;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background-color: white;
+    text-align: center;
+    vertical-align: middle;
+
+}
+
+.tabla-requisitos th, .tabla-requisitos td {
+    border: 1px solid black;
+    padding: 10px 14px;
+    text-align: center;
+    vertical-align: middle;
+}
+
+#requisitos{
+    background-color: aqua;
+    padding: 50px;
+    font-size: 35px;
+    margin: 40px;
+
+}
+
+
